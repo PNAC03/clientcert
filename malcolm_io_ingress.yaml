@@ -13,10 +13,10 @@ spec:
   ingressClassName: nginx
   tls:
     - hosts:
-        - malcolm.io.client
+        - malcolm.io.server
       secretName: malcolmio-server-tls
   rules:
-    - host: malcolm.io.client
+    - host: malcolm.io.server
       http:
         paths:
           - path: /
